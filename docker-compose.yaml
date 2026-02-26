@@ -4,7 +4,6 @@ services:
       context: .
       dockerfile: Dockerfile
     container_name: mail-service
-    image: duynguyen03/mail:v1
     ports:
       - "4567:4567"
     environment:
@@ -14,7 +13,7 @@ services:
       - SMTP_USERNAME=${SMTP_USERNAME}
       - SMTP_PASSWORD=${SMTP_PASSWORD}
     networks:
-      - mail-service-network
+      - health-management_health-management-network
 networks:
-  mail-service-network:
-    driver: bridge
+  health-management_health-management-network: 
+    external: true

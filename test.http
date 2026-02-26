@@ -2,7 +2,7 @@ POST http://localhost:4567/api/v1/mail/verify_code
 Content-Type: application/json
 
 {
-  "email": "nguyenducduypc160903@gmail.com"
+  "email": "hson83869999@gmail.com"
 }
 
 ###
@@ -30,7 +30,7 @@ POST http://localhost:4567/api/v1/mail/verify_code
 Content-Type: application/json
 
 {
-  "email": "nllsover8.0@gmail.com"
+  "email": "hson83869999@gmail.com"
 }
 
 
@@ -39,6 +39,6 @@ POST http://localhost:4567/api/v1/mail/validate_code
 Content-Type: application/json
 
 {
-  "email": "nllsover8.0@gmail.com",
-  "code": "8ab0f4a0"
+  "email": "hson83869999@gmail.com",
+  "code": "7065478d"
 }
